@@ -12,3 +12,7 @@
 4)	game mechanics including dice, ability check and more. (10 points)
 8.	user will get updated profile for future game (10 points)
 9.	user could rate each other after game (5 points)
+
+>  Bonus function: 
+Item system includes item aquire, usage and remove. (5 points)
+
