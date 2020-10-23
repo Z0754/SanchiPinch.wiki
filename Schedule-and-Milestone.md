@@ -1,4 +1,4 @@
-# Schedule till the end of the semester of 2020 fall
+## Schedule till the end of the semester of 2020 fall
 
 > Initialization Phase: Oct 19, 2020 ~ Oct 23, 2020 
 * Finializing the purposal
