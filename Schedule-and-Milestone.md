@@ -15,8 +15,10 @@
 * Implement gaming and post gaming 
 
 * Code checkpoint due on **Nov 9**
+* Presentation slides due on **Nov 9**
+* Presentation on **Nov 11**
 
 > Demo and review Phase: Nov 18, 2020 ~ Nov 25, 2020 
-* Presentation due on **Nov 20**
+
 
 * Final submission due on **Nov 25**
